@@ -11,6 +11,7 @@ Studi kasus pada repositori ini adalah **Chatbot Asisten Informasi Hak Cipta**, 
 ```text
 ├── Praktikum_RAG_Dokumen_Asli_UU_Hak_Cipta.ipynb   # Notebook Google Colab (Source Code Utama)
 ├── UU_28_2014_Hak_Cipta.pdf                        # Dokumen PDF Asli (External Knowledge Base)
+├── Tugas_Praktikum8.pdf                            # Tugas
 └── README.md                                       # Dokumentasi Repositori
 ```
 
